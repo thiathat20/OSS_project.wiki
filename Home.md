@@ -1,7 +1,34 @@
-# Welcome to the OSS_project wiki!
+# Home
 
-![꽃](https://cdn.pixabay.com/photo/2020/04/21/06/41/flower-5071405_1280.jpg)
+![꽃](https://postfiles.pstatic.net/MjAyMTA1MDFfMjMx/MDAxNjE5ODYwNzQ3MzUz.VKjV_ubyMN2x65APmINQhA4IbcQkuLC9SXD4BMLe9AQg.nxLPB84AstEwpC8Eaw58rvzTmMbARWplkNhRZzsWmeMg.PNG.patcha1/%EA%B0%84%ED%8C%902png.png?type=w773)
 
-5월 1일 (토) - 진형
-헤더 파일과 메인 생성
+OSS 2분만 만의 특별한 게시판
+
+
+
+## 목차
+0. [Home](https://github.com/thiathat20/OSS_project/wiki)
+
+1. 서비스
+    * 서비스 상세
+    * 사용 가이드
+    * 기술 상세
+
+2. 협업
+    * 개발일지
+    * 프로젝트 참여자
+
+## WHO WE ARE
+1. 정진형
+    * gitbub ID : thiathat20
+    * [github 블로그](thiathat20.github.io)
+2. 박훈성
+    * github ID : patcha98
+    * [github 블로그](patcha98.github.io)
+
+
+
+## 현재 진행 중 (개발일지에 추가 예정)
+ * 5월 1일 (토)
+     * 진형 헤더 파일과 메인 생성
 메인에 함수를 채워야 함
