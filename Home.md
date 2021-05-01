@@ -2,7 +2,7 @@
 
 ![간판](https://postfiles.pstatic.net/MjAyMTA1MDFfMjMx/MDAxNjE5ODYwNzQ3MzUz.VKjV_ubyMN2x65APmINQhA4IbcQkuLC9SXD4BMLe9AQg.nxLPB84AstEwpC8Eaw58rvzTmMbARWplkNhRZzsWmeMg.PNG.patcha1/%EA%B0%84%ED%8C%902png.png?type=w773)
 
-OSS 2분만 만의 특별한 게시판
+OSS 2분반 만의 특별한 게시판
 
 
 
