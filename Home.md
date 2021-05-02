@@ -32,3 +32,6 @@ OSS 2분반 만의 특별한 게시판
  * 5월 1일 (토)
      * 진형 헤더 파일과 메인 생성
 메인에 함수를 채워야 함
+
+
+![네트워킹 이미지](https://postfiles.pstatic.net/MjAyMTA1MDJfNTAg/MDAxNjE5OTQ5NTc1NTg5.4Qt-_qhwYWmsiSXH-kW12ir35SRNtyi5LUrdeOPYQdAg.OAyBA4RwgJObGzT0rMyGgQLWN4u4HSiqStwB1VIuNqEg.PNG.patcha1/%E2%80%94Pngtree%E2%80%94internet_media_exchange_social_media_5244969.png?type=w773)
