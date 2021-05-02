@@ -21,10 +21,10 @@ OSS 2분반 만의 특별한 게시판
 ## WHO WE ARE
 1. 정진형
     * gitbub ID : thiathat20
-    * [github 블로그](thiathat20.github.io)
+    * [github 블로그](https://thiathat20.github.io)
 2. 박훈성
     * github ID : patcha98
-    * [github 블로그](patcha98.github.io)
+    * [github 블로그](https://patcha98.github.io)
 
 
 
