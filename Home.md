@@ -19,10 +19,10 @@ OSS 2분반 만의 특별한 게시판
     * [프로젝트 참여자](https://github.com/thiathat20/OSS_project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 ## WHO WE ARE
-1. 정진형
+1. 정진형😉
     * gitbub ID : thiathat20
     * [github 블로그](https://thiathat20.github.io)
-2. 박훈성
+2. 박훈성😂
     * github ID : patcha98
     * [github 블로그](https://patcha98.github.io)
 
