@@ -2,7 +2,7 @@
 
 ![간판](https://postfiles.pstatic.net/MjAyMTA1MDFfMjMx/MDAxNjE5ODYwNzQ3MzUz.VKjV_ubyMN2x65APmINQhA4IbcQkuLC9SXD4BMLe9AQg.nxLPB84AstEwpC8Eaw58rvzTmMbARWplkNhRZzsWmeMg.PNG.patcha1/%EA%B0%84%ED%8C%902png.png?type=w773)
 
-OSS 2분반 만의 특별한 게시판
+### 🟦OSS 2분반 만의 특별한 게시판🟦
 
 
 
@@ -19,6 +19,8 @@ OSS 2분반 만의 특별한 게시판
     * [프로젝트 참여자](https://github.com/thiathat20/OSS_project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 ## WHO WE ARE
+### -팀소개-
+* 안녕하세요. 저희는 21800679 정진형 21800333 박훈성입니다. 저희의 첫 팀 프로젝트 주제는 게시판이며, 저희 분반의 소통의 부족함을 해결하고자 본 프로젝트를 기획하였습니다.
 1. 정진형😉
     * gitbub ID : thiathat20
     * [github 블로그](https://thiathat20.github.io)
