@@ -16,6 +16,7 @@
 
 2. 협업
     * [개발 일지](https://github.com/thiathat20/OSS_project/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+    * [사용 함수](https://github.com/thiathat20/OSS_project/wiki/%EC%82%AC%EC%9A%A9-%ED%95%A8%EC%88%98)
     * [프로젝트 참여자](https://github.com/thiathat20/OSS_project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 3. 기획의도
     * 코로나19로 인해 소통이 부족한 우리 분반. 교수님과 학생, 학생과 학생 사이의 소통 및 교류를 위한 커뮤니티 게시판을 만들어보자!
